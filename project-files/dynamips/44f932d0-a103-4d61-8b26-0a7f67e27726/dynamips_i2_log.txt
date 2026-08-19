@@ -1,0 +1,22 @@
+Aug 19 12:14:26.227 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Aug 19 12:14:26.228 HYPERVISOR: Started on IP = localhost, TCP port = 56984.
+Aug 19 12:14:26.710 HYPERVISOR: exec_cmd: hypervisor version 
+Aug 19 12:14:26.710 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\PRATHIBA\GNS3\projects\DHCP\project-files\dynamips 
+Aug 19 12:14:26.710 GENERAL: working_dir=C:\Users\PRATHIBA\GNS3\projects\DHCP\project-files\dynamips
+Aug 19 12:14:26.711 HYPERVISOR: exec_cmd: ethsw create Switch1 
+Aug 19 12:14:27.398 HYPERVISOR: exec_cmd: nio create_udp udp-3b86aff7-722a-49e2-8a83-e80351c43879 10001 127.0.0.1 10000 
+Aug 19 12:14:27.398 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-3b86aff7-722a-49e2-8a83-e80351c43879 
+Aug 19 12:14:27.422 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-3b86aff7-722a-49e2-8a83-e80351c43879 1 
+Aug 19 12:14:27.474 HYPERVISOR: exec_cmd: nio create_udp udp-38bc9f6b-0ef3-4259-b648-9bf3b7ca4459 10002 127.0.0.1 10003 
+Aug 19 12:14:27.474 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-38bc9f6b-0ef3-4259-b648-9bf3b7ca4459 
+Aug 19 12:14:27.484 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-38bc9f6b-0ef3-4259-b648-9bf3b7ca4459 1 
+Aug 19 12:14:28.026 HYPERVISOR: exec_cmd: nio create_udp udp-80243341-5103-48b8-833a-fbb8d374c4ec 10006 127.0.0.1 10007 
+Aug 19 12:14:28.027 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-80243341-5103-48b8-833a-fbb8d374c4ec 
+Aug 19 12:14:28.047 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-80243341-5103-48b8-833a-fbb8d374c4ec 1 
+Aug 19 12:14:28.092 HYPERVISOR: exec_cmd: nio create_udp udp-2d88e45f-dd15-4195-beed-5075ff2c0d7d 10008 127.0.0.1 10009 
+Aug 19 12:14:28.092 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-2d88e45f-dd15-4195-beed-5075ff2c0d7d 
+Aug 19 12:14:28.110 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-2d88e45f-dd15-4195-beed-5075ff2c0d7d 1 
+Aug 19 12:15:08.550 HYPERVISOR: exec_cmd: ethsw delete Switch1 
+Aug 19 12:15:08.657 HYPERVISOR: exec_cmd: hypervisor stop 
+Aug 19 12:15:08.720 HYPERVISOR: Stopped.
+Aug 19 12:15:08.720 GENERAL: reset done.
